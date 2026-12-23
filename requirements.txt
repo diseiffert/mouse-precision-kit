@@ -1,0 +1,7 @@
+pywinauto==0.6.9
+PyAutoGUI==0.9.54
+mss==10.2.0
+Pillow==13.0.0
+pywin32==312
+comtypes==1.5.0
+opencv-python-headless==5.1.0.95
