@@ -1,0 +1,35 @@
+# Ambiente e dependências locais
+.venv/
+venv/
+ahk/
+ahk-scripts/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Capturas de tela e saídas de teste (podem conter a sua tela!)
+screenshots/
+verify*/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+grid-*.json
+
+# Temporários e pacotes
+*.tmp
+*.log
+*.zip
+!releases/alexa-ui-kit-windows-v1.0.0.zip
+dist/
+build/
+release/
+
+# Sistema / editores
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
